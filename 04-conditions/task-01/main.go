@@ -5,7 +5,7 @@ import "fmt"
 func main() {
 
 	var number int
-	//fmt.Scan(&number)
+	fmt.Scan(&number)
 	if number == 0 {
 		fmt.Println("zero")
 	} else if number > 0 {
