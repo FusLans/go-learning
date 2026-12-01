@@ -3,12 +3,13 @@ package main
 import "fmt"
 
 func main() {
-	number := -1
+	var number int
+
 	if number == 0 {
-		fmt.Print("zero")
-	} else if number == 1 {
-		print("positive")
-	} else if number == -1 {
-		fmt.Print("negative")
+		fmt.Println("zero")
+	} else if number > 0 {
+		println("positive")
+	} else if number < 0 {
+		fmt.Println("negative")
 	}
 }
