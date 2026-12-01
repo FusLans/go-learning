@@ -10,7 +10,7 @@ func main() {
 		fmt.Println("zero")
 	} else if number > 0 {
 		fmt.Println("positive")
-	} else if number < 0 {
+	} else {
 		fmt.Println("negative")
 	}
 }
