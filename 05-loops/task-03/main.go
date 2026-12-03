@@ -5,8 +5,8 @@ import "fmt"
 func main() {
 	var start int
 	var end int
-	var taget int
-	fmt.Scan(&start, &end, &taget)
+	var target int
+	fmt.Scan(&start, &end, &target)
 	var sum int
 
 	if start > end {
@@ -14,13 +14,14 @@ func main() {
 	} else {
 		for ; start <= end; start++ {
 			sum += start
-			if sum >= taget {
-				fmt.Println(start, sum)
+			if sum >= target {
 				break
 			}
 		}
-		if sum < taget {
+		if sum < target {
 			fmt.Println("not found")
+		} else {
+			fmt.Println(start, sum)
 		}
 	}
 
