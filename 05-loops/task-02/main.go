@@ -12,16 +12,12 @@ func main() {
 	if start > end {
 		fmt.Println("invalid")
 	} else {
-		for start <= end {
+		for ; start <= end; start++ {
 			if start == skip {
-				start++
 				continue
 			}
-
 			sum += start
 			count++
-			start++
-
 		}
 		fmt.Println(count, sum)
 	}
