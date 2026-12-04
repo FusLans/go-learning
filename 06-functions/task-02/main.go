@@ -7,12 +7,12 @@ func main() {
 	var quantity int
 	var percent int
 	fmt.Scan(&unitPrice, &quantity, &percent)
-	total, status := orderTotal(unitPrice, quantity)
-	if !status {
+	total, ok := orderTotal(unitPrice, quantity)
+	if !ok {
 		fmt.Println("invalid")
 	} else {
-		priceWithDiscount, status := applyDiscount(total, percent)
-		if !status {
+		priceWithDiscount, ok := applyDiscount(total, percent)
+		if !ok {
 			fmt.Println("invalid")
 		} else {
 			fmt.Println(priceWithDiscount)
