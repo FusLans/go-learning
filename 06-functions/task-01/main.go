@@ -16,7 +16,7 @@ func main() {
 }
 
 func remainingStock(stock, sold int) (int, bool) {
-	if stock < 0 || sold < 0 || stock-sold < 0 {
+	if stock < 0 || sold < 0 || stock < sold {
 		return 0, false
 	}
 	return stock - sold, true
