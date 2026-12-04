@@ -30,7 +30,7 @@ func orderTotal(unitPrice, quantity int) (int, bool) {
 }
 
 func applyDiscount(total, percent int) (int, bool) {
-	if percent < 0 || percent > 100 {
+	if total < 0 || percent < 0 || percent > 100 {
 		return 0, false
 	}
 	dicount := total * percent / 100
