@@ -15,7 +15,7 @@ func processRequest(quantity int) {
 	if quantity < 1 || quantity > 100 {
 		fmt.Println("invalid")
 		return
-	} else {
-		fmt.Println("accepted", quantity)
 	}
+	fmt.Println("accepted", quantity)
+
 }
