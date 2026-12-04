@@ -33,6 +33,6 @@ func applyDiscount(total, percent int) (int, bool) {
 	if total < 0 || percent < 0 || percent > 100 {
 		return 0, false
 	}
-	dicount := total * percent / 100
-	return total - dicount, true
+	discountAmount := total * percent / 100
+	return total - discountAmount, true
 }
