@@ -24,5 +24,5 @@ func runBatch(planned, failAt int) {
 		}
 		remaining--
 	}
-	fmt.Println("complete")
+	fmt.Println("completed")
 }
