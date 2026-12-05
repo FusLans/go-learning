@@ -28,7 +28,7 @@ func runJob(connectionAvailable, sessionAvailable bool) {
 		return
 	}
 	defer fmt.Println("session closed")
-	if connectionAvailable && sessionAvailable {
-		fmt.Println("processed")
-	}
+
+	fmt.Println("processed")
+
 }
