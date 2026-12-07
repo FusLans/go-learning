@@ -6,8 +6,8 @@ func main() {
 	var stock int
 	var quantity int
 	fmt.Scan(&stock, &quantity)
-	result := deductStock(&stock, quantity)
-	if result {
+	ok := deductStock(&stock, quantity)
+	if ok {
 		fmt.Println(stock)
 	} else {
 		fmt.Println("invalid")
@@ -21,7 +21,7 @@ func deductStock(stock *int, quantity int) bool {
 
 	}
 
-	if *stock < quantity || *stock < 0 || quantity < 0 {
+	if *stock < quantity || *stock < 0 || quantity <= 0 {
 		return false
 	}
 
