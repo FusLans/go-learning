@@ -16,7 +16,7 @@ func main() {
 }
 
 func reserveStock(primary, backup *int, quantity int) bool {
-	if primary == nil || backup == nil {
+	if primary == nil || backup == nil || primary == backup {
 		return false
 	}
 	if *primary < 0 || *backup < 0 || quantity <= 0 {
